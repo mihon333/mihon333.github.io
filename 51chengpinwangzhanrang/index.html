@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51成品网站_企业成品建站_成品网站模板与源码</title>
+<meta name="description" content="51成品网站提供企业成品网站模板与整站源码，涵盖官网、营销落地页、商城与行业站，安装即用、可二次开发，助力快速上线。">
+<meta name="keywords" content="51成品网站,成品网站,成品网站模板,企业成品建站,成品网站源码">
+<meta name="author" content="51成品网站">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="51成品网站_企业成品建站_成品网站模板与源码">
+<meta property="og:description" content="51成品网站提供企业成品网站模板与整站源码，安装即用、可二次开发，助力快速上线。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#12479e;
+  --brand-soft:#e8f1ff;
+  --accent:#f59e0b;
+  --ink:#14213d;
+  --body:#3d4a63;
+  --muted:#6b7892;
+  --line:#e2e8f2;
+  --bg:#f6f9fd;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,33,61,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--body);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+h1,h2,h3,h4{color:var(--ink);line-height:1.35;margin:0 0 .6em;font-weight:700;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;height:4.25rem;}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--ink);
+  letter-spacing:.4px;display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{display:flex;gap:.25rem;margin-left:auto;}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;color:var(--body);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--ink);font-size:1.15rem;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(245,158,11,.16),transparent 60%),
+    linear-gradient(160deg,#eef5ff 0%,#ffffff 60%);
+  padding:3.6rem 0 3.2rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);letter-spacing:.3px;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:1.03rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:var(--white);color:var(--brand-dark);border-color:#c9dcff;}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats div span{font-size:.86rem;color:var(--muted);}
+
+/* Section base */
+section{padding:3.4rem 0;}
+section.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);}
+.sec-head p{color:var(--muted);margin:0;}
+.tag-line{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.12em;text-transform:uppercase;}
+
+/* Grid cards */
+.grid{display:grid;gap:1.35rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9dcff;}
+.card h3{font-size:1.06rem;margin-bottom:.45rem;}
+.card p{font-size:.93rem;margin:0;color:var(--body);}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;margin-bottom:.85rem;font-weight:700;
+}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.82rem;color:var(--muted);}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--body);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:11px;background:var(--white);padding:.35rem .6rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;padding:.3rem .2rem;width:190px;color:var(--ink);
+  font-family:inherit;background:transparent;
+}
+.search-box input:focus-visible{outline:none;}
+.search-result{font-size:.88rem;color:var(--muted);min-height:1.4em;margin:-1rem 0 1.2rem;}
+.no-match{
+  display:none;text-align:center;color:var(--muted);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+.no-match.show{display:block;}
+
+/* Template cards */
+.tpl-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.tpl{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.tpl:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9dcff;}
+.tpl-media{position:relative;overflow:hidden;background:#eef3fb;}
+.tpl-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s;}
+.tpl:hover .tpl-media img{transform:scale(1.06);}
+.tpl-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,33,61,.82);color:#fff;
+  font-size:.75rem;padding:.22rem .62rem;border-radius:7px;font-weight:600;letter-spacing:.3px;
+}
+.tpl-body{padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tpl-body h3{font-size:1.05rem;margin:0;}
+.tpl-body p{font-size:.92rem;margin:0;color:var(--body);}
+.tpl-feats{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem;}
+.tpl-feats span{font-size:.78rem;background:var(--brand-soft);color:var(--brand-dark);padding:.16rem .55rem;border-radius:6px;}
+.tpl-foot{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:auto;padding-top:.9rem;border-top:1px solid var(--line);
+}
+.tpl-price{font-weight:800;color:var(--brand-dark);font-size:1rem;}
+.tpl-actions{display:flex;gap:.45rem;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--body);
+  border-radius:9px;padding:.34rem .68rem;font-size:.83rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+.mini-btn.liked{background:#fff1f0;border-color:#fca5a5;color:#c81e1e;}
+.mini-btn.saved{background:#fffbeb;border-color:#fcd34d;color:#a16207;}
+
+/* Steps */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.7rem;font-weight:800;color:#d5e3fb;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem;}
+.step p{font-size:.92rem;margin:0;}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;font-size:.96rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+.article-note{
+  background:var(--brand-soft);border-left:4px solid var(--brand);
+  border-radius:0 var(--radius) var(--radius) 0;padding:1.1rem 1.25rem;
+  font-size:.95rem;margin:1.6rem 0;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:56rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);font-size:.9rem;flex-shrink:0;}
+.faq-item.open .faq-q{color:var(--brand-dark);}
+.faq-item.open .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-a p{padding-bottom:1rem;margin:0;font-size:.94rem;}
+.faq-item.open .faq-a{max-height:420px;}
+
+/* Comments / news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:flex;gap:1rem;align-items:flex-start;
+}
+.news-date{
+  flex-shrink:0;width:4.3rem;text-align:center;background:var(--brand-soft);
+  border-radius:10px;padding:.5rem .2rem;color:var(--brand-dark);
+}
+.news-date strong{display:block;font-size:1.15rem;line-height:1.1;}
+.news-date span{font-size:.76rem;}
+.news-item h3{font-size:1rem;margin-bottom:.3rem;}
+.news-item p{font-size:.9rem;margin:0;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 68%,#2f8df0);
+  color:#fff;border-radius:18px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(18,71,158,.28);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem);}
+.cta p{color:rgba(255,255,255,.9);max-width:40rem;margin:0 auto 1.4rem;}
+.cta .btn{background:#fff;color:var(--brand-dark);}
+.cta .btn:hover{background:#eaf2ff;color:var(--brand-dark);}
+.cta .btn-outline{background:transparent;border:1px solid rgba(255,255,255,.65);color:#fff;}
+.cta .btn-outline:hover{background:rgba(255,255,255,.14);color:#fff;}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;}
+
+/* Footer */
+.site-footer{background:#14213d;color:#c3cfe6;padding:2.8rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.85rem;}
+.site-footer a{color:#c3cfe6;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.footer-desc{font-size:.9rem;color:#9fb0cd;max-width:26rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.84rem;color:#8fa1c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(20,33,61,.94);color:#fff;padding:.68rem 1.2rem;border-radius:11px;
+  font-size:.9rem;z-index:90;opacity:0;visibility:hidden;transition:all .28s;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,33,61,.5);z-index:95;
+  display:grid;place-items:center;padding:1.2rem;
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal.show{opacity:1;visibility:visible;}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:26rem;width:100%;padding:1.7rem;
+  box-shadow:0 24px 60px rgba(20,33,61,.3);transform:translateY(14px);transition:transform .25s;
+}
+.modal.show .modal-card{transform:translateY(0);}
+.modal-card h3{font-size:1.1rem;margin-bottom:.5rem;}
+.modal-card p{font-size:.93rem;color:var(--body);}
+.modal-close{
+  margin-top:1.1rem;width:100%;border:none;border-radius:10px;padding:.7rem;
+  background:var(--brand);color:#fff;font-family:inherit;font-size:.95rem;font-weight:600;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;gap:1.8rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:4.25rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem .9rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 14px 30px rgba(20,33,61,.1);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.2rem 0 2.4rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .news-item{flex-direction:column;gap:.7rem;}
+  .news-date{width:auto;display:inline-flex;align-items:baseline;gap:.4rem;padding:.35rem .8rem;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .cta{padding:1.9rem 1.1rem;}
+  .logo{font-size:1.05rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51成品网站",
+  "url":"https://www.51chengwai.example/",
+  "description":"51成品网站提供企业成品网站模板与整站源码，涵盖官网、营销落地页、商城与行业站，安装即用、可二次开发，助力快速上线。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51chengwai.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"51成品网站",
+    "url":"https://www.51chengwai.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">51成品网站</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首屏</a>
+      <a href="#advantage">核心优势</a>
+      <a href="#templates">成品模板</a>
+      <a href="#flow">上线流程</a>
+      <a href="#service">服务保障</a>
+      <a href="#news">站内资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成品网站 · 安装即用 · 可二次开发</span>
+        <h1>51成品网站，让企业<span>成品建站</span>更快落地</h1>
+        <p class="hero-lead">51成品网站以成熟的企业成品网站模板为核心，提供可直接部署的整站源码与可视化配置方案。无论是品牌官网、产品展示站、营销落地页还是行业资讯站，都能在标准成品框架上快速完成内容替换、样式微调与功能扩展，把建站周期从数周压缩到数天。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#templates">浏览成品模板</a>
+          <a class="btn btn-ghost" href="#flow">了解上线流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>680+</strong><span>在售成品模板</span></div>
+          <div><strong>3 天</strong><span>平均交付周期</span></div>
+          <div><strong>99.9%</strong><span>站点稳定可用率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/51chengpin-hero/960/660" alt="51成品网站后台管理界面与企业成品网站首页预览" loading="eager" width="960" height="660">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Advantage -->
+  <section id="advantage" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Core Advantage</span>
+        <h2>为什么选择企业成品建站</h2>
+        <p>相比从零定制开发，成品网站模板把页面结构、交互逻辑与后台能力提前验证完毕，企业只需聚焦自身内容与业务目标，即可获得稳定、可维护的线上门面。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>交付周期可控</h3>
+          <p>成品网站模板的页面框架与后台结构均已就绪，从选型到上线通常只需 3 至 7 个工作日，避免定制项目中反复确认原型带来的时间损耗，营销节点不再被开发排期拖累。</p>
+        </article>
+        <article class="card">
+          <div class="icon">◎</div>
+          <h3>成本结构透明</h3>
+          <p>51成品网站采用一次性授权加可选增值服务的模式，模板价格、二次开发工时与服务范围提前写明，企业可在预算范围内自由组合，避免后期隐藏费用与需求蔓延。</p>
+        </article>
+        <article class="card">
+          <div class="icon">✦</div>
+          <h3>视觉体系规范</h3>
+          <p>每套成品网站都遵循统一的栅格、字号与间距规范，配色经过对比度校验，移动端与桌面端在断点切换时保持一致的视觉节奏，适合需要长期维护的品牌站点。</p>
+        </article>
+        <article class="card">
+          <div class="icon">◈</div>
+          <h3>代码结构清晰</h3>
+          <p>成品网站源码采用语义化标签组织页面，样式变量集中管理，脚本职责边界明确，便于企业自有技术人员接手维护，也方便后续接入统计、客服与表单系统。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⌘</div>
+          <h3>SEO 基础扎实</h3>
+          <p>模板默认输出唯一的标题与描述标签、规范的标题层级、图片替代文本与结构化数据，并提供站点地图与链接规范化配置，帮助搜索引擎准确理解页面主题。</p>
+        </article>
+        <article class="card">
+          <div class="icon">◐</div>
+          <h3>扩展接口开放</h3>
+          <p>成品建站并非封闭交付，模板预留了内容模型、导航配置与模块插槽，可按需增加产品分类、案例库、下载中心或多语言切换，满足企业阶段性成长的需要。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Templates -->
+  <section id="templates">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Template Library</span>
+        <h2>成品网站模板库</h2>
+        <p>以下为 51成品网站近期上架的成品网站模板，覆盖品牌官网、营销落地页、行业门户与轻商城四类场景。使用下方标签与搜索框可快速筛选适合的成品网站源码。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="brand">品牌官网</button>
+        <button class="chip" data-filter="landing">营销落地页</button>
+        <button class="chip" data-filter="portal">行业门户</button>
+        <button class="chip" data-filter="shop">轻商城</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="tplSearch" style="position:absolute;left:-9999px;">搜索成品网站模板</label>
+          <input id="tplSearch" type="search" placeholder="搜索模板关键词，如 制造 / 教育">
+        </div>
+      </div>
+      <p class="search-result" id="searchResult" aria-live="polite"></p>
+
+      <div class="tpl-grid" id="tplGrid">
+
+        <article class="tpl" data-cat="brand" data-key="制造 机械 工业 品牌官网 企业">
+          <div class="tpl-media">
+            <img src="https://picsum.photos/seed/51-tpl-1/720/450" alt="制造业企业成品网站模板首页展示" loading="lazy" width="720" height="450">
+            <span class="tpl-tag">品牌官网</span>
+          </div>
+          <div class="tpl-body">
+            <h3>智造工业官网</h3>
+            <p>面向机械制造与工业零部件企业的整套成品网站，包含公司实力、产品矩阵、产线展示与资质认证模块，适合做产品参数与选型引导。</p>
+            <div class="tpl-feats"><span>产品分类</span><span>案例展示</span><span>询价表单</span></div>
+            <div class="tpl-foot">
+              <span class="tpl-price">￥1980</span>
+              <div class="tpl-actions">
+                <button class="mini-btn like" type="button" aria-label="点赞该模板">👍 <i class="like-num">36</i></button>
+                <button class="mini-btn save" type="button" aria-label="收藏该模板">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="landing" data-key="教育 课程 招生 落地页 营销 培训">
+          <div class="tpl-media">
+            <img src="https://picsum.photos/seed/51-tpl-2/720/450" alt="教育培训课程营销落地页成品网站模板效果" loading="lazy" width="720" height="450">
+            <span class="tpl-tag">营销落地页</span>
+          </div>
+          <div class="tpl-body">
+            <h3>课程招生落地页</h3>
+            <p>为教育培训机构设计的单页成品网站，围绕课程价值、师资亮点与报名转化路径编排内容，首屏信息聚焦，表单入口多处出现。</p>
+            <div class="tpl-feats"><span>首屏转化</span><span>表单收集</span><span>倒计时模块</span></div>
+            <div class="tpl-foot">
+              <span class="tpl-price">￥980</span>
+              <div class="tpl-actions">
+                <button class="mini-btn like" type="button" aria-label="点赞该模板">👍 <i class="like-num">52</i></button>
+                <button class="mini-btn save" type="button" aria-label="收藏该模板">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="portal" data-key="行业 门户 资讯 新闻 资讯站">
+          <div class="tpl-media">
+            <img src="https://picsum.photos/seed/51-tpl-3/720/450" alt="行业资讯门户成品网站的多栏目首页布局" loading="lazy" width="720" height="450">
+            <span class="tpl-tag">行业门户</span>
+          </div>
+          <div class="tpl-body">
+            <h3>行业资讯门户</h3>
+            <p>适合垂直行业的资讯聚合站，具备多级栏目、专题聚合、作者信息与热门排行，内容更新频率高的站点可直接套用这套成品网站模板。</p>
+            <div class="tpl-feats"><span>多级栏目</span><span>专题聚合</span><span>热门排行</span></div>
+            <div class="tpl-foot">
+              <span class="tpl-price">￥1680</span>
+              <div class="tpl-actions">
+                <button class="mini-btn like" type="button" aria-label="点赞该模板">👍 <i class="like-num">29</i></button>
+                <button class="mini-btn save" type="button" aria-label="收藏该模板">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="shop" data-key="商城 电商 零售 购物 轻商城">
+          <div class="tpl-media">
+            <img src="https://picsum.photos/seed/51-tpl-4/720/450" alt="轻商城成品网站模板的商品列表与购物车界面" loading="lazy" width="720" height="450">
+            <span class="tpl-tag">轻商城</span>
+          </div>
+          <div class="tpl-body">
+            <h3>轻量零售商城</h3>
+            <p>面向单品牌零售的轻量化商城成品网站，提供商品列表、规格选择、购物车与订单查询，适合 SKU 数量不多的品牌直销场景。</p>
+            <div class="tpl-feats"><span>规格选择</span><span>购物车</span><span>订单查询</span></div>
+            <div class="tpl-foot">
+              <span class="tpl-price">￥2480</span>
+              <div class="tpl-actions">
+                <button class="mini-btn like" type="button" aria-label="点赞该模板">👍 <i class="like-num">41</i></button>
+                <button class="mini-btn save" type="button" aria-label="收藏该模板">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="brand" data-key="医疗 健康 诊所 品牌官网 机构">
+          <div class="tpl-media">
+            <img src="https://picsum.photos/seed/51-tpl-5/720/450" alt="健康医疗机构的成品网站模板服务介绍页" loading="lazy" width="720" height="450">
+            <span class="tpl-tag">品牌官网</span>
+          </div>
+          <div class="tpl-body">
+            <h3>康养服务官网</h3>
+            <p>为健康管理机构与专科诊所打造的成品网站，突出服务项目、专家团队与预约流程，配色克制、信息层级清楚，适配移动端浏览习惯。</p>
+            <div class="tpl-feats"><span>项目介绍</span><span>专家团队</span><span>在线预约</span></div>
+            <div class="tpl-foot">
+              <span class="tpl-price">￥1880</span>
+              <div class="tpl-actions">
+                <button class="mini-btn like" type="button" aria-label="点赞该模板">👍 <i class="like-num">33</i></button>
+                <button class="mini-btn save" type="button" aria-label="收藏该模板">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="landing" data-key="活动 会务 发布 落地页 营销">
+          <div class="tpl-media">
+            <img src="https://picsum.photos/seed/51-tpl-6/720/450" alt="会议活动报名落地页成品网站模板的日程模块" loading="lazy" width="720" height="450">
+            <span class="tpl-tag">营销落地页</span>
+          </div>
+          <div class="tpl-body">
+            <h3>活动报名落地页</h3>
+            <p>适用于峰会、发布会与线下沙龙的活动专题成品网站，内含议程时间轴、嘉宾卡片、地点指引与报名入口，可快速替换为任意活动主题。</p>
+            <div class="tpl-feats"><span>议程时间轴</span><span>嘉宾卡片</span><span>报名入口</span></div>
+            <div class="tpl-foot">
+              <span class="tpl-price">￥880</span>
+              <div class="tpl-actions">
+                <button class="mini-btn like" type="button" aria-label="点赞该模板">👍 <i class="like-num">24</i></button>
+                <button class="mini-btn save" type="button" aria-label="收藏该模板">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-match" id="noMatch">没有找到匹配的成品网站模板，试试更换关键词或切换分类标签。</div>
+
+      <div class="article-note">
+        选型建议：若企业短期内以品牌曝光与信任建立为主，可优先考虑品牌官网类成品网站模板；若当前目标为活动获客与线索收集，营销落地页类模板的转化路径更短；当业务横跨多个品类且需要内容沉淀时，行业门户与轻商城的组合部署效率更高。
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section id="flow" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Launch Flow</span>
+        <h2>成品网站四步上线流程</h2>
+        <p>从需求确认到站点上线，51成品网站将成品建站的每个环节标准化，企业可清楚掌握进度与交付物，避免沟通中的理解偏差。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求梳理与选型</h3>
+          <p>根据行业属性、内容体量与转化目标确定成品网站模板方向，明确必备栏目与页面数量，形成一份可执行的页面清单与功能清单。</p>
+        </div>
+        <div class="step">
+          <h3>内容替换与配置</h3>
+          <p>在成品网站后台完成公司介绍、产品资料、图片与联系方式的录入，调整导航结构与模块顺序，无需从零设计页面。</p>
+        </div>
+        <div class="step">
+          <h3>样式微调与联调</h3>
+          <p>按品牌色系替换主色与中性色变量，检查各断点下的布局表现，验证表单提交、搜索筛选与分享功能是否正常响应。</p>
+        </div>
+        <div class="step">
+          <h3>部署上线与验收</h3>
+          <p>完成域名解析、证书配置与站点地图提交，确认标题描述、图片替代文本与结构化数据无误后正式上线，并留存交付文档。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section id="service">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://picsum.photos/seed/51-service/900/640" alt="51成品网站团队进行成品网站开发与售后支持的场景" loading="lazy" width="900" height="640">
+        </figure>
+        <div>
+          <span class="tag-line">Service Support</span>
+          <h2>成品网站的服务与保障</h2>
+          <p>成品建站的价值不仅在于一次交付，更在于上线之后的持续可用。51成品网站为每套成品网站模板提供规范化的交付文档与技术响应机制，让企业内部团队也能独立完成日常内容维护。</p>
+          <ul class="checklist">
+            <li>授权说明清晰：模板使用范围、域名绑定数量与二次开发边界均在合同中列明。</li>
+            <li>交付物完整：包含源码文件、部署说明、内容维护手册与后台操作指引。</li>
+            <li>响应有节奏：工作日提交的技术问题按约定时限回复，紧急故障优先处理。</li>
+            <li>升级可追溯：模板版本更新保留变更记录，企业可按需选择是否同步升级。</li>
+            <li>数据可迁移：内容以结构化方式存储，后续更换服务商时导出不被限制。</li>
+          </ul>
+          <p style="margin-top:1.2rem;">对于有长期网站运营计划的企业，建议在上线阶段同步配置访问统计与站点性能监测，结合成品网站模板自身的 SEO 基础配置，形成可复盘的运营闭环。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Site News</span>
+        <h2>成品建站资讯与观察</h2>
+        <p>围绕成品网站选型、模板迭代与线上运营的站内资讯，帮助企业判断合适的建站时机与方案组合。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><strong>03</strong><span>12月</span></div>
+          <div>
+            <h3>年末官网改版窗口，成品网站为何成为中小企业首选</h3>
+            <p>进入第四季度，许多企业启动官网改版计划。相比定制开发的漫长排期，成品网站模板在页面结构与后台能力上已完成验证，配合内容团队的集中整理，可在年末前完成上线，为新年度的推广活动预留充足时间。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>21</strong><span>11月</span></div>
+          <div>
+            <h3>成品网站模板的响应式细节：断点、图片与字号的三重协同</h3>
+            <p>响应式体验的优劣往往体现在细节。合理的断点设置、图片的最大宽度限制与弹性字号体系需要同时成立，才能保证成品网站在手机、平板与桌面端都具备稳定的阅读节奏，这也是模板持续迭代的重点方向。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>09</strong><span>11月</span></div>
+          <div>
+            <h3>从落地页到品牌官网：企业线上资产的阶段化建设思路</h3>
+            <p>不少企业先从营销落地页切入市场，再逐步补齐品牌官网与内容栏目。这种阶段化路径降低了初期投入风险，也要求成品网站具备良好的扩展性，使页面与栏目可以在后续平滑增减而不影响整体风格。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>26</strong><span>10月</span></div>
+          <div>
+            <h3>成品网站源码交接清单：上线前应当确认的十个要点</h3>
+            <p>上线前的验收环节决定后续维护效率。建议企业逐项确认标题与描述标签、标题层级、图片替代文本、表单校验、移动端导航折叠、站点地图提交与统计代码安装，形成一份可留存的上线检查记录。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">FAQ</span>
+        <h2>关于成品网站的常见问题</h2>
+        <p>汇总企业在选购与使用成品网站模板时最常提出的问题，帮助你更快做出决策。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成品网站和定制开发的主要区别是什么？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>成品网站基于已经完成并通过验证的模板框架交付，页面结构与后台能力相对固定，企业主要完成内容填充与样式微调；定制开发则从需求调研与原型设计开始，灵活度高但周期和成本显著增加。多数中小企业以品牌展示与获客为目标的场景，成品网站模板已经能够覆盖主要需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">购买成品网站模板后可以自行修改代码吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。51成品网站交付的成品网站源码采用语义化标签与集中式样式变量，企业自有技术人员可在授权范围内进行样式调整、模块增减与接口对接。若涉及框架层面的深度改造，建议提前沟通，避免影响后续版本升级的兼容性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一套成品网站模板可以绑定几个域名？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>标准授权通常限定于一个主域名及其子域名使用。若企业需要为不同产品线或地区市场部署多个站点，可选择多域名授权方案，由服务方协助完成站点复制与内容分区配置，减少重复搭建的工作量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成品网站上线后如何进行内容维护？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>交付时会同步提供内容维护手册，说明各栏目内容模型、图片尺寸建议与发布流程。企业运营人员按手册在后台录入或更新内容即可，无需接触代码。对于需要频繁更新的专题页面，也可使用模板预留的模块插槽快速调整版块顺序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持后续增加多语言或会员功能？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>支持。成品网站模板预留了扩展接口与内容模型，可在此基础上增加语言切换、会员登录、下载中心或在线客服等模块。扩展前建议先评估现有信息架构，确认新增模块与原有导航层级的衔接方式，避免后期栏目层级过深影响用户体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>找到合适的成品网站，今天就启动上线</h2>
+        <p>告诉我们你的行业、预期栏目与目标上线时间，51成品网站会推荐匹配的成品网站模板组合，并提供完整的部署与验收清单。</p>
+        <div class="cta-actions">
+          <button class="btn" type="button" id="ctaBtn">获取选型建议</button>
+          <a class="btn btn-outline" href="#templates">返回模板库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51成品网站</h4>
+        <p class="footer-desc">专注企业成品网站与成品网站模板的交付服务，提供可直接部署的整站源码、可视化配置方案与持续技术支持，帮助企业以可控成本完成线上门面建设。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#advantage">核心优势</a></li>
+          <li><a href="#templates">成品模板</a></li>
+          <li><a href="#flow">上线流程</a></li>
+          <li><a href="#service">服务保障</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>模板分类</h4>
+        <ul>
+          <li><a href="#templates">品牌官网模板</a></li>
+          <li><a href="#templates">营销落地页模板</a></li>
+          <li><a href="#templates">行业门户模板</a></li>
+          <li><a href="#templates">轻商城模板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">站内资讯</a></li>
+          <li><a href="#service">交付文档说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51成品网站 版权所有 · 企业成品建站与成品网站模板服务</span>
+      <span>本页内容围绕成品网站选型与部署整理，供企业建站决策参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">获取成品网站选型建议</h3>
+    <p>请准备以下信息：所属行业与主营产品、期望的页面数量与栏目结构、是否需要多语言或商城能力、计划上线时间。发送后，51成品网站将为你匹配最适合的成品网站模板组合，并附上部署与验收清单。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 模板筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#tplGrid .tpl'));
+  var searchInput = document.getElementById('tplSearch');
+  var searchResult = document.getElementById('searchResult');
+  var noMatch = document.getElementById('noMatch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var keyOk = !q || card.dataset.key.toLowerCase().indexOf(q) > -1 || card.textContent.toLowerCase().indexOf(q) > -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noMatch.classList.toggle('show', visible === 0);
+    if(q){
+      searchResult.textContent = '关键词“' + searchInput.value.trim() + '”共匹配到 ' + visible + ' 套成品网站模板。';
+    } else {
+      searchResult.textContent = '当前分类共展示 ' + visible + ' 套成品网站模板。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = num - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = num + 1;
+        showToast('感谢点赞，已计入模板热度');
+      }
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.innerHTML = '☆ 收藏';
+        showToast('已取消收藏该成品网站模板');
+      } else {
+        btn.classList.add('saved');
+        btn.innerHTML = '★ 已收藏';
+        showToast('已收藏，可在选型清单中查看');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('ctaBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+})();
+</script>
+</body>
+</html>
