@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大摆锤舞蹈_大摆锤舞蹈教学与舞团演出_大摆锤舞蹈音乐与赛事</title>
+<meta name="description" content="大摆锤舞蹈是融合甩手与圆形摆动的流行舞蹈，提供大摆锤舞蹈教学、音乐推荐、舞团演出、赛事日程与用户作品点评。">
+<meta name="keywords" content="大摆锤舞蹈,大摆锤舞蹈教学,大摆锤舞蹈音乐,大摆锤舞蹈舞团">
+<meta name="theme-color" content="#2b3a67">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大摆锤舞蹈",
+  "url": "https://www.dabaichuidance.example/",
+  "description": "专注大摆锤舞蹈的教学、舞团演出、音乐推荐与赛事活动平台。",
+  "foundingDate": "2019-05-18",
+  "sameAs": ["https://www.dabaichuidance.example/studio"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大摆锤舞蹈",
+  "url": "https://www.dabaichuidance.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.dabaichuidance.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#4a6fd4;
+  --accent:#ff7a59;
+  --accent-2:#ffd166;
+  --ink:#1c2233;
+  --muted:#5b6478;
+  --line:#e3e7f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(43,58,103,.10);
+  --shadow-sm:0 4px 14px rgba(43,58,103,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,1.6vw + 1rem,2.1rem)}
+h3{font-size:clamp(1.1rem,.7vw + .9rem,1.35rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand)}
+.logo .dot{
+  width:30px;height:30px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--accent-2),var(--accent) 60%,var(--brand-2));
+  box-shadow:0 0 0 4px rgba(255,122,89,.15);
+  animation:swing 3.2s ease-in-out infinite;
+}
+@keyframes swing{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;font-weight:600;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef2fd;color:var(--brand)}
+.nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav a.is-active{color:#fff;background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#2b3a67 0%,#3c4f8d 45%,#4a6fd4 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-18vw;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,209,102,.30),transparent 65%);
+}
+.hero::before{
+  content:"";position:absolute;left:-14vw;bottom:-24vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,89,.28),transparent 68%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.2rem,4vw,4.2rem) 0}
+.hero h1{font-size:clamp(1.9rem,3.4vw,3rem);letter-spacing:1px;margin-bottom:.7rem}
+.hero-sub{font-size:clamp(1rem,.8vw + .85rem,1.15rem);color:#dbe4ff;max-width:44ch}
+.badge-row{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.4rem 0}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.32rem .8rem;border-radius:999px;font-size:.85rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  cursor:pointer;border:0;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,122,89,.42)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,122,89,.5)}
+.btn-primary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:0 24px 60px rgba(10,20,50,.45);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card{
+  position:absolute;left:-6%;bottom:-8%;background:#fff;color:var(--ink);
+  border-radius:16px;padding:.8rem 1.1rem;box-shadow:var(--shadow);font-size:.88rem;line-height:1.5;
+  border-left:5px solid var(--accent);
+}
+.hero-card strong{display:block;font-size:1.05rem;color:var(--brand)}
+
+/* section base */
+section{padding:clamp(2.6rem,4vw,4.4rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);
+  background:#e8eefc;padding:.25rem .75rem;border-radius:999px;margin-bottom:.7rem;
+}
+.lead{color:var(--muted)}
+
+/* cards grid */
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow-sm);
+  border:1px solid var(--line);overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d6f7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem}
+.card-body p{margin:0;color:var(--muted);font-size:.94rem}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-2);background:#eef2fd;padding:.18rem .6rem;border-radius:999px}
+.meta{display:flex;gap:.9rem;color:#8791a6;font-size:.82rem;flex-wrap:wrap}
+
+/* filters */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.search-box{margin-left:auto;position:relative}
+.search-box input{
+  width:min(240px,60vw);padding:.48rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2)}
+.empty-tip{color:var(--muted);font-size:.95rem;padding:.6rem 0;display:none}
+.empty-tip.show{display:block}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split h2{margin-bottom:.8rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:#fff;border-radius:16px;padding:1.1rem;text-align:center;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.stat b{display:block;font-size:clamp(1.3rem,2vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1.6rem}
+.timeline::before{content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem 0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline span{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline p{margin:.3rem 0 0;color:var(--muted);font-size:.93rem}
+
+/* works with actions */
+.work-actions{display:flex;gap:.6rem;align-items:center;margin-top:.7rem;flex-wrap:wrap}
+.act{
+  background:#f5f7fc;border:1px solid var(--line);border-radius:999px;padding:.36rem .85rem;
+  font-size:.85rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.act:hover{background:#eef2fd;color:var(--brand);border-color:#c9d6f7}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.act.liked{background:#fff0ec;color:#e3543a;border-color:#ffc7b8}
+.act.faved{background:#fff8e6;color:#c8871a;border-color:#ffe2a3}
+.act.copied{background:#e9f7ef;color:#1f8a53;border-color:#bfe7d0}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .ico{color:var(--brand-2);transition:transform .25s;font-weight:700}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,#2b3a67,#4a6fd4);color:#fff;border-radius:24px;padding:clamp(1.8rem,3vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.subscribe h2{margin-bottom:.5rem}
+.subscribe p{color:#dbe4ff;margin:0}
+.form-inline{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-inline input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.95rem;color:var(--ink);
+}
+.form-inline input:focus{outline:3px solid var(--accent-2);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);z-index:200;transition:transform .3s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* footer */
+footer{background:#1c2233;color:#c3cbdd;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer a{color:#c3cbdd;font-size:.92rem}
+footer a:hover{color:var(--accent-2)}
+.foot-links li{margin-bottom:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;color:#8d97ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:5rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-2);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:90;
+  box-shadow:0 8px 22px rgba(74,111,212,.45);opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .hero-card{left:auto;right:6%;bottom:-6%}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:4vw;right:4vw;top:calc(100% + 6px);
+    background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+    flex-direction:column;padding:.6rem;display:none;
+  }
+  .nav.open{display:flex}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .subscribe{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-card{position:static;margin-top:1rem;border-radius:14px}
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>大摆锤舞蹈</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">舞种解析</a>
+      <a href="#courses">舞蹈教学</a>
+      <a href="#works">作品展示</a>
+      <a href="#events">赛事日程</a>
+      <a href="#star">舞团与人物</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="大摆锤舞蹈介绍">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>大摆锤舞蹈：甩手成圆，律动成海</h1>
+        <p class="hero-sub">大摆锤舞蹈以双臂大幅摆动、重心快速转移为核心，配合鼓点形成强烈的视觉节奏。这套动作在短视频平台迅速走红，如今已发展为兼具健身与表演属性的流行舞蹈体系。</p>
+        <div class="badge-row">
+          <span class="badge">入门友好</span>
+          <span class="badge">燃脂高效</span>
+          <span class="badge">适合团舞</span>
+          <span class="badge">音乐驱动</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#courses">查看舞蹈教学</a>
+          <a class="btn btn-ghost" href="#works">浏览热门作品</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=70" alt="舞者在室内排练大摆锤舞蹈，双臂大幅摆动" loading="eager">
+        <div class="hero-card">
+          <strong>今日热门</strong>
+          《重拍落地》大摆锤舞蹈 · 已获得 1.2 万次跟练
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="reveal">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">舞种解析</span>
+          <h2>大摆锤舞蹈的动作逻辑与身体收益</h2>
+          <p>大摆锤舞蹈的命名来源于动作形态：双臂在肩关节带动下做前后、左右的大幅度摆动，躯干随之扭转，视觉上如同钟摆反复划出弧线。它并非单纯的摆臂，而是要求下肢站稳、核心收紧、肩胛放松，用胯与腰的联动把力量传递到手臂末端。</p>
+          <p>从音乐关系看，大摆锤舞蹈强调弱拍蓄力、强拍甩出。常见编排在副歌前两拍收住重心，副歌第一拍完成一次完整的“摆锤”，肩线始终朝向镜头，形成干净利落的画面节奏。这也是它特别适合短视频拍摄的原因。</p>
+          <p>在体能层面，持续三到五分钟的大摆锤舞蹈组合相当于中高强度有氧训练，对肩带稳定肌群、腰腹旋转肌群以及心肺耐力都有帮助。初学者若出现肩颈僵硬，多数是因为手臂主动发力代替了躯干带动，教学环节会重点纠正这一点。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=70" alt="舞蹈教练在镜面教室里分解大摆锤舞蹈的摆臂动作" loading="lazy">
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2.4rem">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">动作要点</span>
+            <h3>四点定位法</h3>
+            <p>肩、肘、腕、指尖四点保持放松的弧线，摆动过程中肘部不完全锁死，末端带一点弹性延迟，画面会更轻盈，也更不容易拉伤肩袖。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">节奏训练</span>
+            <h3>弱拍蓄力不抢拍</h3>
+            <p>大摆锤舞蹈的魅力在于“留白”，弱拍只做小幅回摆，把大幅度的动作让给强拍。跟着节拍器从 90 BPM 起练，稳定后再提到 110 BPM。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">舞台呈现</span>
+            <h3>队形与视线管理</h3>
+            <p>团体大摆锤舞蹈常以三排错位展开，每个摆臂方向朝向同一个斜前方 45 度，形成整齐的波浪感，观众视角下层次最清楚。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>7</b><span>年教学内容积累</span></div>
+        <div class="stat"><b>120+</b><span>套成片动作编排</span></div>
+        <div class="stat"><b>36</b><span>城市合作舞团</span></div>
+        <div class="stat"><b>8.6万</b><span>累计跟练人次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" class="reveal" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">舞蹈教学</span>
+        <h2>大摆锤舞蹈课程：从零基础到舞台成团</h2>
+        <p class="lead">课程按难度与训练目标划分，所有教学内容围绕大摆锤舞蹈的摆臂、重心与音乐理解展开，可按标签筛选，也可直接搜索动作名称。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="filter-btn is-active" data-filter="all">全部课程</button>
+        <button class="filter-btn" data-filter="beginner">零基础</button>
+        <button class="filter-btn" data-filter="burn">燃脂强化</button>
+        <button class="filter-btn" data-filter="stage">舞台编排</button>
+        <button class="filter-btn" data-filter="music">音乐卡点</button>
+        <div class="search-box">
+          <input type="search" id="courseSearch" placeholder="搜索课程或动作关键词" aria-label="搜索大摆锤舞蹈课程">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="courseGrid">
+        <article class="card course-card" data-cat="beginner">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="零基础大摆锤舞蹈入门课学员在练习基础摆臂" loading="lazy">
+          <div class="card-body">
+            <span class="tag">零基础</span>
+            <h3>第一课：摆臂起势与站姿</h3>
+            <p>从脚掌抓地、骨盆中立开始，建立稳定的下盘，再学发力路径。四十五分钟内完成可以连续八次不出肩颈酸痛的完整摆动。</p>
+            <div class="meta"><span>时长 45 分钟</span><span>强度 ★☆☆</span></div>
+          </div>
+        </article>
+        <article class="card course-card" data-cat="music">
+          <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=800&q=70" alt="学员跟随鼓点练习大摆锤舞蹈卡点" loading="lazy">
+          <div class="card-body">
+            <span class="tag">音乐卡点</span>
+            <h3>重拍识别与卡点进阶</h3>
+            <p>拆解鼓组、贝斯与合成器层次，学会在副歌落点完成完整摆锤动作，让每一帧都踩在观众的期待之上。</p>
+            <div class="meta"><span>时长 38 分钟</span><span>强度 ★★☆</span></div>
+          </div>
+        </article>
+        <article class="card course-card" data-cat="burn">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="大摆锤舞蹈燃脂训练班的学员进行高强度连跳" loading="lazy">
+          <div class="card-body">
+            <span class="tag">燃脂强化</span>
+            <h3>十五分钟高密度循环</h3>
+            <p>以组间不休息的方式循环四套摆锤组合，心率维持在有氧上限区间，兼顾肩带耐力与腰腹旋转控制。</p>
+            <div class="meta"><span>时长 15 分钟</span><span>强度 ★★★</span></div>
+          </div>
+        </article>
+        <article class="card course-card" data-cat="stage">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="舞团在舞台上排练大摆锤舞蹈团体队形" loading="lazy">
+          <div class="card-body">
+            <span class="tag">舞台编排</span>
+            <h3>六人队形与视线统一</h3>
+            <p>包含进场、变队形、副歌爆发与收尾定格四个段落，重点解决多人摆动时方向不一致的问题。</p>
+            <div class="meta"><span>时长 62 分钟</span><span>强度 ★★☆</span></div>
+          </div>
+        </article>
+        <article class="card course-card" data-cat="beginner">
+          <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=800&q=70" alt="大摆锤舞蹈基础课教学中教练示范肩关节热身" loading="lazy">
+          <div class="card-body">
+            <span class="tag">零基础</span>
+            <h3>热身与肩关节保护</h3>
+            <p>练前八分钟肩胛激活与胸椎旋转，练后三分钟摆臂放松。系统讲解常见错误动作与自我纠正方法。</p>
+            <div class="meta"><span>时长 22 分钟</span><span>强度 ★☆☆</span></div>
+          </div>
+        </article>
+        <article class="card course-card" data-cat="music">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="大摆锤舞蹈推荐音乐歌单界面与耳机" loading="lazy">
+          <div class="card-body">
+            <span class="tag">音乐卡点</span>
+            <h3>歌单推荐与分段练习</h3>
+            <p>整理适合大摆锤舞蹈的中速电子、国风鼓点与街头说唱曲目，标注每首的可用副歌时间段。</p>
+            <div class="meta"><span>时长 30 分钟</span><span>强度 ★☆☆</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="courseEmpty">没有匹配的大摆锤舞蹈课程，换个关键词试试，例如“热身”或“卡点”。</p>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">作品展示</span>
+        <h2>本期精选：舞者投稿的大摆锤舞蹈作品</h2>
+        <p class="lead">这些作品来自不同城市的舞者与舞团，涵盖街舞馆、校园社团与线下快闪。每个作品都可以点赞、收藏并复制分享链接。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card work-card">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=70" alt="街头快闪中大摆锤舞蹈舞者整齐摆臂的瞬间" loading="lazy">
+          <div class="card-body">
+            <span class="tag">城市快闪</span>
+            <h3>《潮汐节奏》八人快闪版</h3>
+            <p>以海岸广场为舞台，借海风方向统一摆臂视角。整段动作在副歌部分连续三次完成完整摆锤，收尾以扇形定格结束，现场观众跟着数拍。</p>
+            <div class="meta"><span>创作：潮汐舞团</span><span>时长 2 分 10 秒</span><span>跟拍 3,412</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="1862" aria-label="为大摆锤舞蹈作品点赞">♥ <span class="cnt">1862</span></button>
+              <button class="act fav-btn" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="act copy-btn" data-url="https://www.dabaichuidance.example/works/tide" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=70" alt="校园舞社成员在操场上表演大摆锤舞蹈" loading="lazy">
+          <div class="card-body">
+            <span class="tag">校园社团</span>
+            <h3>《午后操场》十二人队形版</h3>
+            <p>编排重点在队形变化，十二人分成三组错位摆动，形成层层递进的波纹。动作幅度收敛但节奏干净，适合新生排练与社团展演。</p>
+            <div class="meta"><span>创作：南岸舞社</span><span>时长 1 分 48 秒</span><span>跟拍 2,105</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="1247" aria-label="为大摆锤舞蹈作品点赞">♥ <span class="cnt">1247</span></button>
+              <button class="act fav-btn" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="act copy-btn" data-url="https://www.dabaichuidance.example/works/campus" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card">
+          <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=900&q=70" alt="舞者在街头灯光下完成大摆锤舞蹈转身摆臂" loading="lazy">
+          <div class="card-body">
+            <span class="tag">街头风格</span>
+            <h3>《重拍落地》个人独舞</h3>
+            <p>加入转身与后撤步的组合变化，打破连续摆动的单调感。第三段副歌改用单臂大幅甩动，另一侧手臂贴住身体，形成强烈的斜线构图。</p>
+            <div class="meta"><span>创作：阿柚</span><span>时长 1 分 32 秒</span><span>跟拍 4,876</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="2934" aria-label="为大摆锤舞蹈作品点赞">♥ <span class="cnt">2934</span></button>
+              <button class="act fav-btn" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="act copy-btn" data-url="https://www.dabaichuidance.example/works/solo" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70" alt="健身房内学员集体练习大摆锤舞蹈燃脂版" loading="lazy">
+          <div class="card-body">
+            <span class="tag">训练课堂</span>
+            <h3>《燃脂摆锤》四十人课堂实录</h3>
+            <p>以健身房的镜墙为背景，整堂课采用连续摆锤循环。画面里能看到不同基础的学员逐步跟上节奏，后半段加入跳跃版变式提升强度。</p>
+            <div class="meta"><span>创作：燃点舞蹈馆</span><span>时长 3 分 05 秒</span><span>跟拍 1,690</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="958" aria-label="为大摆锤舞蹈作品点赞">♥ <span class="cnt">958</span></button>
+              <button class="act fav-btn" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="act copy-btn" data-url="https://www.dabaichuidance.example/works/fatburn" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="reveal" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">赛事日程</span>
+          <h2>大摆锤舞蹈赛事与线下活动安排</h2>
+          <p>为了让更多舞者站上真实的舞台，我们与各地舞团、学校社团和商业广场合作，全年安排交流赛、快闪与工作坊。赛事采用“完成度优先、幅度其次”的评分思路，鼓励舞者把动作做稳而不是做猛。</p>
+          <p>每场活动会提前开放报名，并公布推荐音乐与基本动作范围。参赛者可自行编排，也可以在官方提供的三段结构基础上做变化，裁判重点观察节奏准确度、摆臂线条与团队整齐度。</p>
+          <ul class="timeline">
+            <li>
+              <span>2027 年 1 月 17 日</span>
+              <h3>冬季大摆锤舞蹈交流赛</h3>
+              <p>团队组与个人组同时开赛，场地为城市体育馆，现场设观众评分环节。</p>
+            </li>
+            <li>
+              <span>2027 年 3 月 8 日</span>
+              <h3>三八节城市快闪计划</h3>
+              <p>联合六座城市的商场中庭，同一时间表演同一套摆锤动作，形成城市联动。</p>
+            </li>
+            <li>
+              <span>2027 年 4 月 26 日</span>
+              <h3>大摆锤舞蹈编创工作坊</h3>
+              <p>两天制课程，覆盖动作拆解、音乐剪辑与队形设计，结课作品可参与年度展演。</p>
+            </li>
+            <li>
+              <span>2027 年 6 月 13 日</span>
+              <h3>年度舞台展演与颁奖</h3>
+              <p>优秀团队与个人获得合作舞团邀约机会，作品将收录进年度精选合集。</p>
+            </li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=900&q=70" alt="大摆锤舞蹈交流赛现场，参赛团队正在进行舞台表演" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- STAR -->
+  <section id="star" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">舞团与人物</span>
+        <h2>推动大摆锤舞蹈走向舞台的舞者</h2>
+        <p class="lead">他们各自站在不同的训练方向，却都在把大摆锤舞蹈的动作语言打磨得更成熟。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=70" alt="大摆锤舞蹈编排教师林澄在排练室示范动作" loading="lazy">
+          <div class="card-body">
+            <span class="tag">编舞教师</span>
+            <h3>林澄</h3>
+            <p>主张“先站稳再摆大”，把肩带稳定训练引入入门课。她编排的六人队形版本被多所高校舞社采用，动作路线清晰，适合新手照练。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="大摆锤舞蹈音乐制作人周闻在录音棚选曲" loading="lazy">
+          <div class="card-body">
+            <span class="tag">音乐制作</span>
+            <h3>周闻</h3>
+            <p>为大摆锤舞蹈制作过多首专用节拍曲目，强调副歌前两拍的静默处理。他认为摆锤动作需要呼吸空间，音乐留白比堆叠音效更有效。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=70" alt="大摆锤舞蹈舞团团长苏晚在排练厅带队训练" loading="lazy">
+          <div class="card-body">
+            <span class="tag">舞团团长</span>
+            <h3>苏晚</h3>
+            <p>带领潮汐舞团完成多次城市快闪，擅长把街景空间变成舞台。她要求团员统一视线角度，让每个镜头都能拍到整齐的摆臂弧线。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + SUBSCRIBE -->
+  <section id="faq" class="reveal" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于大摆锤舞蹈的常见疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有舞蹈基础，能学大摆锤舞蹈吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。大摆锤舞蹈的动作结构相对集中，核心只有摆臂、重心转移和节奏三段。入门课会先解决站姿和肩颈放松，通常两到三次课就能完成基础组合，但动作幅度需要随身体适应逐步加大。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">练大摆锤舞蹈会不会伤到肩膀？<span class="ico">+</span></button>
+          <div class="faq-a"><p>关键在发力来源。如果靠手臂肌肉硬甩，肩袖确实容易被拉扯；正确做法是用躯干旋转带动肩带，手臂保持放松。练前充分激活肩胛，练后做胸椎放松，基本能避免不适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">适合大摆锤舞蹈的音乐有哪些特点？<span class="ico">+</span></button>
+          <div class="faq-a"><p>节奏稳定、副歌段落明显、鼓点干净是主要特征。速度在每分钟 95 到 118 拍之间比较容易掌握，电子舞曲、国风鼓点和街头说唱都适合。选曲时注意副歌长度够完成两到三次完整摆动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参加大摆锤舞蹈赛事需要提前准备什么？<span class="ico">+</span></button>
+          <div class="faq-a"><p>先确认报名组别与推荐音乐，准备好已报备的伴奏文件，并在赛前完成队形与视线练习。团队赛建议统一服装色系，避免因画面过杂影响裁判判断动作线条。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向平台投稿自己的大摆锤舞蹈作品？<span class="ico">+</span></button>
+          <div class="faq-a"><p>把完整视频上传后填写动作名称、时长与创作信息即可提交。通过初审后将出现在作品展示区，优秀作品会进入精选合集并获得赛事推荐机会。</p></div>
+        </div>
+      </div>
+
+      <div class="subscribe" style="margin-top:3rem">
+        <div>
+          <h2>订阅大摆锤舞蹈周报</h2>
+          <p>每周推送新编动作、推荐音乐与近期赛事信息，帮助你持续练习不中断。</p>
+        </div>
+        <form class="form-inline" id="subForm">
+          <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="输入邮箱订阅大摆锤舞蹈周报" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>大摆锤舞蹈</h4>
+        <p style="font-size:.92rem">专注大摆锤舞蹈的教学研发、音乐推荐与线下活动组织，让更多人以稳定的动作享受摆动节奏。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul class="foot-links">
+          <li><a href="#intro">舞种解析</a></li>
+          <li><a href="#courses">舞蹈教学</a></li>
+          <li><a href="#works">作品展示</a></li>
+          <li><a href="#events">赛事日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>练习资源</h4>
+        <ul class="foot-links">
+          <li><a href="#courses">入门动作分解</a></li>
+          <li><a href="#courses">音乐卡点课</a></li>
+          <li><a href="#star">舞团与人物</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul class="foot-links">
+          <li><a href="#faq">作品投稿说明</a></li>
+          <li><a href="#events">赛事合作咨询</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大摆锤舞蹈 · 保留所有权利</span>
+      <span>关键词：大摆锤舞蹈 · 大摆锤舞蹈教学 · 大摆锤舞蹈音乐</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 课程筛选与搜索 */
+  var filterBtns=Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var courseCards=Array.prototype.slice.call(document.querySelectorAll('.course-card'));
+  var courseSearch=document.getElementById('courseSearch');
+  var courseEmpty=document.getElementById('courseEmpty');
+  var activeFilter='all';
+
+  function applyCourseFilter(){
+    var q=(courseSearch.value||'').trim().toLowerCase();
+    var visible=0;
+    courseCards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchQ=(!q||text.indexOf(q)>-1);
+      var ok=matchCat&&matchQ;
+      card.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    courseEmpty.classList.toggle('show',visible===0);
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      activeFilter=btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){b.classList.remove('is-active');});
+      btn.classList.add('is-active');
+      applyCourseFilter();
+    });
+  });
+  courseSearch.addEventListener('input',applyCourseFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.cnt');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      var cur=parseInt(span.textContent,10);
+      span.textContent=liked?String(base+1):String(base);
+      btn.setAttribute('aria-label',liked?'已点赞，点击取消':'为大摆锤舞蹈作品点赞');
+      showToast(liked?'已为大摆锤舞蹈作品点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.innerHTML=faved?'★ 已收藏':'☆ 收藏';
+      showToast(faved?'已加入收藏，可在个人中心查看':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-url');
+      function done(){
+        btn.classList.add('copied');
+        btn.textContent='已复制';
+        showToast('大摆锤舞蹈作品链接已复制到剪贴板');
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.textContent='复制链接';
+        },2200);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){done();});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');}catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      var icon=q.querySelector('.ico');
+      if(icon)icon.textContent='+';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，大摆锤舞蹈周报将发送至 '+email);
+    subForm.reset();
+  });
+
+  /* 滚动显现 */
+  var revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    revealEls.forEach(function(el){io.observe(el);});
+  }else{
+    revealEls.forEach(function(el){el.classList.add('in');});
+  }
+
+  /* 导航高亮 */
+  var sections=['intro','courses','works','events','star','faq'];
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  function updateActive(){
+    var pos=window.scrollY+120,cur=sections[0];
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos)cur=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active',a.getAttribute('href')==='#'+cur);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+    updateActive();
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
